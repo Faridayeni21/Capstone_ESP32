@@ -1,6 +1,6 @@
 # Diagnostik akuisisi FDC2214 Smart Insole
 
-Paket pendamping Bab 7 untuk pembacaan dua FDC2214 pada satu insole (8 kanal). Firmware diagnostik mengirim data lewat USB serial.
+Pembacaan dua FDC2214 pada satu insole (8 kanal). Firmware diagnostik mengirim data lewat USB serial.
 
 - `main/fdc2214_test.c` memuat pengaturan kode arus, waktu konversi, waktu stabilisasi, dan konversi kontinu atau bergantian. Grafik memakai alamat I2C dan kanal fisik. Cocokkan kanal dengan label fisik pada PCB saat menyebut lokasi sensor.
 - `main/i2c_scanner.c` memeriksa respons alamat perangkat pada bus.
@@ -45,8 +45,8 @@ idf.py -B build-scanner -D I2C_SCANNER_TEST=ON build
 idf.py -B build-scanner -p COM3 flash monitor
 ```
 
-## Dokumentasi Bab 7
+## Bab 7
 
-Catat papan, kanal, kode arus, laju aktual, dan kondisi pengujian. Ambil grafik raw dan hasil filter pada dua mode. Simpan log atau grafik hasil pengujian dan jelaskan pekerjaan yang benar-benar dilakukan, termasuk jika menggunakan source bersama dari tim.
+Catat papan, kanal, kode arus, laju aktual, dan kondisi pengujian. Ambil grafik raw dan hasil filter pada dua mode. Simpan log atau grafik hasil pengujian dan jelaskan hasilnya.
 
-Untuk unggah ke GitHub, ekstrak ZIP dan masukkan isi folder sebagai source repository. Sertakan README dan `.gitignore`. Jangan tambahkan hasil build atau rekaman mentah.
+Untuk unggah ke GitHub, sertakan README dan `.gitignore`. Jangan tambahkan hasil build atau rekaman mentah.
